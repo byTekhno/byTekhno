@@ -1,4 +1,3 @@
-[🇷🇺 Русский](README.md) · 🇬🇧 English
 # Hi, I'm Andrew
 
 **Junior Manual QA** · looking for a junior role on a product team  
@@ -24,3 +23,31 @@ Andrwhat86@gmail.com · [Telegram](https://t.me/byTekhno) · [Resume (CV)](https
 ---
 
 ## Skills
+
+```text
+Testing        manual functional (web, mobile web, game builds) · smoke · regression · end-to-end · alpha/beta · usability
+Non-functional performance (FPS/frametime, RAM/VRAM) · usability
+Levels         unit · integration · system · acceptance (theory)
+Approaches     black box · white box (theory)
+Game QA        test plan P0/P1/P2 · saves/Steam Cloud · combo formulas · soak 24–72 h · fuzzing saves/configs · Steam integrations (achievements, overlay, Steam Input, Big Picture) · localization RU/EN
+Test design    EP · BVA · Decision Table · Pairwise · State Transition
+Documentation  test cases · checklists · bug reports · test runs · Markdown test run report (build, date, config, statuses)
+Tools          DevTools · Jira (learning project) · Qase (learning project) · TestIT · Git / GitHub
+Platforms      Web · mobile web (real iPhone / Safari) · Steam (achievements, overlay, Steam Input, Big Picture)
+Languages      RU — native · EN — A2
+
+Currently learning
+  API testing (Postman / Swagger)
+  Client-server architecture and database basics
+  Basic coding — to grow toward automation
+  Game QA: testing on a custom engine, soak/fuzzing, Steam integrations
+
+Education & courses
+  Test Grow — testing course (in progress)
+  Hexlet — Introduction to Testing
+  Stepik — Software Testing from Scratch (theory + practice)
+  Ural Federal University, Yekaterinburg, 2018
+
+Open to opportunities
+  Junior Manual QA · product teams · interested in fintech
+  Telegram: @byTekhno
